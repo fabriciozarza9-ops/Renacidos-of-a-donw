@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Renacidos FC | Oficial 🌌⚽</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --neon-cyan: #00f2ff;
+            --neon-green: #96fbc4;
+            --deep-space: #000428;
+            --hot-pink: #ff0055;
+            --gold: #ffcc00;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: var(--deep-space);
+            background: radial-gradient(circle at center, #001f3f 0%, #000428 100%);
+            color: white;
+            overflow-x: hidden; /* EVITA QUE SE CORTE LA PANTALLA */
+            width: 100%;
+        }
+
+        .stars-container {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            z-index: -1;
+            background: url('https://www.transparenttextures.com/patterns/stardust.png');
+            opacity: 0.3;
+        }
+
+        header {
+            padding: 40px 15px;
+            background: rgba(0, 0, 0, 0.8);
+            border-bottom: 4px solid var(--neon-cyan);
+            text-align: center;
+        }
+
+        .img-galactic {
+            width: 80px; height: 80px;
+            border-radius: 50%;
+            border: 3px solid var(--neon-green);
+            margin: 5px;
+        }
+
+        h1 {
+            font-size: 2.2em;
+            letter-spacing: 3px;
+            color: var(--neon-cyan);
+            text-transform: uppercase;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 100%; /* USA TODO EL ANCHO */
+            padding: 20px 10px;
+        }
+
+        .art-card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(0, 242, 255, 0.2);
+            padding: 20px;
+            margin-bottom: 25px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            width: 100%; /* NO SE SALE DE LA PANTALLA */
+        }
+
+        h2 { color: var(--neon-green); font-size: 1.5em; margin-bottom: 20px; }
+
+        /* ARREGLO DE FOTOS - QUE ENTREN BIEN */
+        .idols-grid {
+            display: flex;
+            flex-direction: column; /* UNA DEBAJO DE OTRA EN CELULAR */
+            gap: 15px;
+        }
+
+        .idol-card {
+            background: rgba(0,0,0,0.8);
+            border-radius: 15px;
+            overflow: hidden;
+            border: 1px solid var(--gold);
+        }
+
+        .idol-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .idol-info { padding: 15px; text-align: center; }
+
+        /* BOTONES QUE NO SE CORTAN */
+        .btn-link {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 15px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 10px;
+            color: white;
+            width: 100%;
+        }
+
+        .btn-gps { background: #4285F4; }
+        .btn-wa { background: #25d366; }
+
+        .map-box {
+            width: 100%;
+            height: 300px;
+            border-radius: 15px;
+            border: 2px solid var(--neon-cyan);
+        }
+
+        footer { padding: 40px 10px; text-align: center; opacity: 0.6; font-size: 0.8em; }
+    </style>
+</head>
+<body>
+
+    <div class="stars-container"></div>
+
+    <header>
+        <img src="https://cdn-icons-png.flaticon.com/512/5323/5323824.png" class="img-galactic">
+        <h1>RENACIDOS FC</h1>
+        <p style="color: var(--neon-green); font-size: 0.9em;">CAAGUAZÚ | BARRIO SAN ROQUE</p>
+    </header>
+
+    <div class="container">
+
+        <div class="art-card">
+            <h2><i class="fas fa-crown"></i> Ídolos del Club</h2>
+            <div class="idols-grid">
+                <div class="idol-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/b/b4/Lionel-Messi-Argentina-2022-FIFA-World-Cup_%28cropped%29.jpg" alt="Messi">
+                    <div class="idol-info"><h3>Lionel Messi</h3><p>El Rey</p></div>
+                </div>
+                <div class="idol-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Ronaldinho_11feb2007.jpg" alt="Ronaldinho">
+                    <div class="idol-info"><h3>Ronaldinho</h3><p>La Magia</p></div>
+                </div>
+                <div class="idol-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Kaka_2009.jpg" alt="Kaká">
+                    <div class="idol-info"><h3>Kaká</h3><p>La Elegancia</p></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="art-card">
+            <h2><i class="fas fa-map-marker-alt"></i> Ubicación (GXVQ+WW8)</h2>
+            <p style="margin-bottom: 10px;">📍 Frente a Escuela María Auxiliadora.</p>
+            <iframe class="map-box" src="https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sCIHM0ogKEICAgICei9HBag!2e10!4m2!3m1!1s0x945f3ddee7f29c87:0x769a8d32b588dc0b5" allowfullscreen="" loading="lazy"></iframe>
+            <a href="https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sCIHM0ogKEICAgICei9HBag!2e10!4m2!3m1!1s0x945f3ddee7f29c87:0x769a8d32b588dc0b6" target="_blank" class="btn-link btn-gps">ABRIR GOOGLE MAPS</a>
+        </div>
+
+        <div class="art-card">
+            <h2><i class="fas fa-phone"></i> Contacto</h2>
+            <a href="https://wa.me/595984596034" target="_blank" class="btn-link btn-wa">WHATSAPP CAPITÁN</a>
+            <a href="https://chat.whatsapp.com/KxEnzdJLQU2EEGp2pBDSNL" target="_blank" class="btn-link" style="background: var(--neon-cyan); color: #000;">GRUPO OFICIAL</a>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>RENACIDOS FC | CAAGUAZÚ 2026 🥀⚽</p>
+    </footer>
+
+</body>
+</html>
